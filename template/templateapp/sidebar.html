@@ -1,0 +1,77 @@
+{% load static %}
+
+<div class="sidebar-wrapper h-100">
+
+    <!-- Logo -->
+    <div class="sidebar-logo text-center py-3">
+        <a href="{% url 'templateapp:home' %}">
+            <img src="{% static 'templateapp/images/TemplatesbyVGDS.png' %}" alt="VGDS Global" class="img-fluid">
+        </a>
+    </div>
+
+    <!-- Menu -->
+    <div class="sidebar-menu">
+
+        <a href="#" class="sidebar-item active">
+            <i class="bi bi-house"></i>
+            <span>Featured</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-graph-up"></i>
+            <span>Most Popular Templates</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-briefcase"></i>
+            <span>Corporate & Business Models</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-bar-chart"></i>
+            <span>Data (Tables, Graphs & Charts)</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-diagram-3"></i>
+            <span>Organization & Planning</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-file-text"></i>
+            <span>Text Slides</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-map"></i>
+            <span>Maps</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-grid"></i>
+            <span>Others</span>
+        </a>
+
+        <a href="#" class="sidebar-item">
+            <i class="bi bi-display"></i>
+            <span>Our Presentation Services</span>
+        </a>
+
+    </div>
+
+    <!-- Bottom Banner -->
+    <div class="sidebar-ad mt-auto">
+        <div class="sidebar-ad-card">
+            <h6>Get your own design team</h6>
+            <lottie-player src="https://lottie.host/333fab65-43b8-402e-ab13-804ead23ca44/XXs1bAkLzV.json"  background="transparent" speed="1" style="width:180px; height:180px; margin:auto;"
+                loop
+                autoplay>
+            </lottie-player>
+            <p>Tailored packages for corporates & teams</p>
+            <button class="btn btn-outline-dark btn-sm rounded-pill">
+                Learn More
+            </button>
+        </div>
+    </div>
+
+</div>

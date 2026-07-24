@@ -1,0 +1,254 @@
+{% extends 'templateapp/base.html' %}
+{% load static %}
+
+{% block title %}Template Gallery - VGDS{% endblock %}
+
+{% block content %}
+
+<div class="container-fluid p-2 vh-100">
+
+    <div class="row g-2">
+
+        <div class="col-md-3 col-xl-2 d-none d-md-block">
+            <div class="layout-column">
+                {% include 'templateapp/sidebar.html' %}
+            </div>
+        </div>
+
+        <div class="col-12 col-md-9 col-xl-10">
+            <div class="layout-column">
+
+                <div class="main-content">
+
+                    <!-- Fixed Header -->
+                    <div class="content-header">
+
+                        <!-- Mobile Menu -->
+                        <button class="btn menu-btn d-md-none" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar">
+                            <i class="bi bi-list"></i>
+                        </button>
+
+                        <!-- Search -->
+                        <div class="search-wrapper">
+
+                            <input type="text" class="form-control" placeholder="Search for templates...">
+                            <button class="search-btn">
+                                <i class="bi bi-search"></i>
+                            </button>
+
+                        </div>
+
+                        <!-- Profile -->
+                        <button class="profile-btn">
+                            <img src="{% static 'templateapp/icons/user123.png' %}" alt="User" class="profile-image">
+                        </button>
+
+                    </div>
+
+                    <!-- Scroll Area -->
+                    <div class="content-scroll">
+                        <!-- Hero Section -->
+                        <div class="hero-section">
+                            <h3 class="section-title mb-3">Our Free Powerpoint Templates</h3>
+                            <div class="card hero-card border-0">
+                                <div class="card-body">
+                                    <div class="row w-100 align-items-center">
+                                        <!-- Left Content -->
+                                        <div class="col-lg-8 col-md-8">
+                                            <h2 class="hero-title">
+                                                Explore ready-to-use templates
+                                            </h2>
+                                            <p class="hero-text">
+                                                Browse a curated selection of templates designed to help teams,
+                                                model, report and present ideas more effectively.
+                                            </p>
+                                        </div>
+
+                                        <!-- Right Image -->
+                                        <div class="col-lg-4 col-md-4 text-center">
+                                            <img src="{% static 'templateapp/images/image50.png' %}" class="img-fluid hero-image" alt="Hero">
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Filter Section -->
+                        <div class="filter-section">
+                            <div class="row align-items-center gy-3">
+                                <!-- Left -->
+                                <div class="col-lg-6">
+                                    <div class="filter-group">
+                                        <span class="filter-label">Type :</span>
+                                        <button class="btn filter-btn active">
+                                            PowerPoint
+                                        </button>
+                                        <button class="btn filter-btn">
+                                            Google Slides
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Right -->
+                                <div class="col-lg-6">
+                                    <div class="filter-group justify-content-lg-end">
+                                        <span class="filter-label">Style :</span>
+                                        <button class="btn filter-btn active">
+                                            All
+                                        </button>
+                                        <button class="btn filter-btn">
+                                            Corporate
+                                        </button>
+                                        <button class="btn filter-btn">
+                                            Creatives
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cards -->
+
+                        <div class="template-section">
+
+                            <div class="row g-4">
+
+                                <!-- Card -->
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="card template-card h-100" data-bs-toggle="modal" data-bs-target="#templateDetailModal">
+                                        <img src="{% static 'templateapp/images/template1.jpg' %}" class="card-img-top template-image" alt="Template">
+                                        <div class="card-body p-0">
+                                            <h5 class="template-title mt-2">
+                                                Co-Presenter & Two Bios PowerPoint Template
+                                            </h5>
+                                            <div class="template-meta">
+                                                <span>
+                                                    <i class="bi bi-display"></i>
+                                                    5 slides
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card -->
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="card template-card h-100">
+                                        <img src="{% static 'templateapp/images/template1.jpg' %}" class="card-img-top template-image" alt="Template">
+                                        <div class="card-body p-0">
+                                            <h5 class="template-title mt-2">
+                                                Co-Presenter & Two Bios PowerPoint Template
+                                            </h5>
+                                            <div class="template-meta">
+                                                <span>
+                                                    <i class="bi bi-display"></i>
+                                                    5 slides
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card -->
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="card template-card h-100">
+                                        <img src="{% static 'templateapp/images/template1.jpg' %}" class="card-img-top template-image" alt="Template">
+                                        <div class="card-body p-0">
+                                            <h5 class="template-title mt-2">
+                                                Co-Presenter & Two Bios PowerPoint Template
+                                            </h5>
+                                            <div class="template-meta">
+                                                <span>
+                                                    <i class="bi bi-display"></i>
+                                                    5 slides
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card -->
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="card template-card h-100">
+                                        <img src="{% static 'templateapp/images/template1.jpg' %}" class="card-img-top template-image" alt="Template">
+                                        <div class="card-body p-0">
+                                            <h5 class="template-title mt-2">
+                                                Co-Presenter & Two Bios PowerPoint Template
+                                            </h5>
+                                            <div class="template-meta">
+                                                <span>
+                                                    <i class="bi bi-display"></i>
+                                                    5 slides
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card -->
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="card template-card h-100">
+                                        <img src="{% static 'templateapp/images/template1.jpg' %}" class="card-img-top template-image" alt="Template">
+                                        <div class="card-body p-0">
+                                            <h5 class="template-title mt-2">
+                                                Co-Presenter & Two Bios PowerPoint Template
+                                            </h5>
+                                            <div class="template-meta">
+                                                <span>
+                                                    <i class="bi bi-display"></i>
+                                                    5 slides
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card -->
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="card template-card h-100">
+                                        <img src="{% static 'templateapp/images/template1.jpg' %}" class="card-img-top template-image" alt="Template">
+                                        <div class="card-body p-0">
+                                            <h5 class="template-title mt-2">
+                                                Co-Presenter & Two Bios PowerPoint Template
+                                            </h5>
+                                            <div class="template-meta">
+                                                <span>
+                                                    <i class="bi bi-display"></i>
+                                                    5 slides
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Template Detail Modal -->
+    {% include 'templateapp/components/template-detail-modal.html' %}
+
+    {% include 'templateapp/components/download-template-modal.html' %}
+
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileSidebar">
+        <div class="offcanvas-body p-2">
+            {% include 'templateapp/sidebar.html' %}
+        </div>
+    </div>
+
+</div>
+
+
+{% endblock %}

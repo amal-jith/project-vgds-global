@@ -1,0 +1,171 @@
+{% load static %}
+
+<div class="modal fade"
+     id="templateDetailModal"
+     tabindex="-1"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+
+        <div class="modal-content content-section">
+
+            <!-- Header -->
+            <div class="modal-header border-0 pb-0">
+
+                <div>
+                    <small class="text-muted">
+                        Templates /
+                        Corporate & Business Models
+                    </small>
+
+                    <h3 class="modal-title fw-semibold mt-2 mb-2">
+                        Co-Presenter & Two Bios PowerPoint Template
+                    </h3>
+                </div>
+
+                <button class="btn-close"
+                        data-bs-dismiss="modal"></button>
+
+            </div>
+
+            <div class="modal-body" id="templateModalBody">
+
+                <!-- ===================== -->
+                <!-- Preview Section -->
+                <!-- ===================== -->
+
+                <div class="row g-4">
+
+                    <!-- Left -->
+                    <div class="col-lg-8">
+
+                        <!-- Main Image -->
+
+                        <div class="preview-image-card">
+                            <img id="mainPreviewImage" src="{% static 'templateapp/images/template1.jpg' %}" class="img-fluid rounded-4 w-100">
+                        </div>
+
+                        <!-- Thumbnail Gallery -->
+
+                        <div class="thumbnail-gallery d-flex gap-3 overflow-auto mt-3 pb-2">
+
+                            <img src="{% static 'templateapp/images/template1.jpg' %}"
+                                 data-image="{% static 'templateapp/images/template1.jpg' %}"
+                                 class="thumbnail-image active">
+
+                            <img src="{% static 'templateapp/images/template2.jpg' %}"
+                                 data-image="{% static 'templateapp/images/template2.jpg' %}"
+                                 class="thumbnail-image">
+
+                            <img src="{% static 'templateapp/images/template3.jpg' %}"
+                                 data-image="{% static 'templateapp/images/template3.jpg' %}"
+                                 class="thumbnail-image">
+
+                            <img src="{% static 'templateapp/images/template4.jpg' %}"
+                                 data-image="{% static 'templateapp/images/template4.jpg' %}"
+                                 class="thumbnail-image">
+
+                            <img src="{% static 'templateapp/images/template1.jpg' %}"
+                                 data-image="{% static 'templateapp/images/template1.jpg' %}"
+                                 class="thumbnail-image">
+
+                        </div>
+
+                    </div>
+
+                    <!-- Right -->
+
+                    <div class="col-lg-4">
+
+                        <div class="download-panel sticky-top">
+
+                            <h2 class="modal-title">
+                                Free
+                                <small class="text-muted fs-6">
+                                    Always Free to Use
+                                </small>
+                            </h2>
+
+                            <button class="btn btn-primary template-download-btn w-100 mt-4 d-flex align-items-center justify-content-center gap-2"  data-bs-toggle="modal" data-bs-target="#downloadTemplateModal">
+                                <img src="{% static 'templateapp/icons/cloud-download.png' %}"  alt="Download" class="download-icon">
+                                <span>Download Template</span>
+                            </button>
+
+                            <button class="btn preview-btn w-100 mt-2 d-flex align-items-center justify-content-center gap-2">
+                                <img src="{% static 'templateapp/icons/show.png' %}"  alt="Download" class="download-icon">
+                                <span>Preview in Browser</span>
+                            </button>
+
+                            <hr>
+
+                            <h6 class="fw-semibold">What's Included</h6>
+
+                            <ul class="list-unstyled template-feature-list mt-3">
+                                <li class="mb-2">
+                                    <img src="{% static 'templateapp/icons/tick-square1.png' %}" alt="Check" class="feature-icon">
+                                    <span>5 Fully Editable Slides</span>
+                                </li>
+                                <li class="mb-2">
+                                    <img src="{% static 'templateapp/icons/tick-square1.png' %}" alt="Check" class="feature-icon">
+                                    <span>PPTX Format</span>
+                                </li>
+                                <li class="mb-2">
+                                    <img src="{% static 'templateapp/icons/tick-square1.png' %}" alt="Check" class="feature-icon">
+                                    <span>Editable Icons</span>
+                                </li>
+                                <li class="mb-2">
+                                    <img src="{% static 'templateapp/icons/tick-square1.png' %}" alt="Check" class="feature-icon">
+                                    <span>Free Fonts</span>
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Next section -->
+                <!-- Navigation Tabs -->
+
+                <div class="template-tabs sticky-top mt-3">
+
+                    <button class="template-tab active" data-target="aboutTemplate">
+                        About This Template
+                    </button>
+
+                    <button class="template-tab" data-target="howToEdit">
+                        How To Edit
+                    </button>
+
+                    <button class="template-tab" data-target="customDesign">
+                        Custom Design Services
+                    </button>
+
+                </div>
+
+
+                <section id="aboutTemplate" class="template-detail-section">
+                    <h2>About This Template</h2>
+                    <!-- CKEditor Content -->
+                </section>
+
+
+                <section id="howToEdit" class="template-detail-section">
+                    <h2>How To Edit</h2>
+                    <!-- CKEditor Content -->
+                </section>
+
+
+                <section id="customDesign" class="template-detail-section">
+                    <h2>Custom Design Services</h2>
+                    <!-- CKEditor Content -->
+                </section>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
